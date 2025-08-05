@@ -1,0 +1,17 @@
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Infrastructure\bin\Debug\net9.0\HolidayManager.Infrastructure.deps.json
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Infrastructure\bin\Debug\net9.0\HolidayManager.Infrastructure.dll
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Infrastructure\bin\Debug\net9.0\HolidayManager.Infrastructure.pdb
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Infrastructure\bin\Debug\net9.0\HolidayManager.Application.dll
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Infrastructure\bin\Debug\net9.0\HolidayManager.Domain.dll
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Infrastructure\bin\Debug\net9.0\HolidayManager.Application.pdb
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Infrastructure\bin\Debug\net9.0\HolidayManager.Domain.pdb
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Infrastructure\obj\Debug\net9.0\HolidayManager.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Infrastructure\obj\Debug\net9.0\HolidayManager.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Infrastructure\obj\Debug\net9.0\HolidayManager.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Infrastructure\obj\Debug\net9.0\HolidayManager.Infrastructure.AssemblyInfo.cs
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Infrastructure\obj\Debug\net9.0\HolidayManager.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Infrastructure\obj\Debug\net9.0\HolidayM.1D2F6E69.Up2Date
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Infrastructure\obj\Debug\net9.0\HolidayManager.Infrastructure.dll
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Infrastructure\obj\Debug\net9.0\refint\HolidayManager.Infrastructure.dll
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Infrastructure\obj\Debug\net9.0\HolidayManager.Infrastructure.pdb
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Infrastructure\obj\Debug\net9.0\ref\HolidayManager.Infrastructure.dll

@@ -1,0 +1,15 @@
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Application\bin\Debug\net9.0\HolidayManager.Application.deps.json
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Application\bin\Debug\net9.0\HolidayManager.Application.dll
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Application\bin\Debug\net9.0\HolidayManager.Application.pdb
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Application\bin\Debug\net9.0\HolidayManager.Domain.dll
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Application\bin\Debug\net9.0\HolidayManager.Domain.pdb
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Application\obj\Debug\net9.0\HolidayManager.Application.csproj.AssemblyReference.cache
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Application\obj\Debug\net9.0\HolidayManager.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Application\obj\Debug\net9.0\HolidayManager.Application.AssemblyInfoInputs.cache
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Application\obj\Debug\net9.0\HolidayManager.Application.AssemblyInfo.cs
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Application\obj\Debug\net9.0\HolidayManager.Application.csproj.CoreCompileInputs.cache
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Application\obj\Debug\net9.0\HolidayM.CBCBDB5B.Up2Date
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Application\obj\Debug\net9.0\HolidayManager.Application.dll
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Application\obj\Debug\net9.0\refint\HolidayManager.Application.dll
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Application\obj\Debug\net9.0\HolidayManager.Application.pdb
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Application\obj\Debug\net9.0\ref\HolidayManager.Application.dll

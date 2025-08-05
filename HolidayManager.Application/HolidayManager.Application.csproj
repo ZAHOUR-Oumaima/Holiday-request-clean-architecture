@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="12.0.0" />
+    <PackageReference Include="MediatR" Version="13.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\HolidayManager.Domain\HolidayManager.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="HolidaysRequests\Commands\DeleteHolidayRequest\" />
+    <Folder Include="HolidaysRequests\Commands\UpdateHolidayRequest\" />
+    <Folder Include="HolidaysRequests\Dtos\" />
+    <Folder Include="HolidaysRequests\Queries\GetHolidayRequest\" />
+    <Folder Include="HolidaysRequests\Queries\GetHolidayRequestsList\" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

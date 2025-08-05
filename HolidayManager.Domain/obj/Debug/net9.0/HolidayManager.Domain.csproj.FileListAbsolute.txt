@@ -1,0 +1,11 @@
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Domain\bin\Debug\net9.0\HolidayManager.Domain.deps.json
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Domain\bin\Debug\net9.0\HolidayManager.Domain.dll
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Domain\bin\Debug\net9.0\HolidayManager.Domain.pdb
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Domain\obj\Debug\net9.0\HolidayManager.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Domain\obj\Debug\net9.0\HolidayManager.Domain.AssemblyInfoInputs.cache
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Domain\obj\Debug\net9.0\HolidayManager.Domain.AssemblyInfo.cs
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Domain\obj\Debug\net9.0\HolidayManager.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Domain\obj\Debug\net9.0\HolidayManager.Domain.dll
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Domain\obj\Debug\net9.0\refint\HolidayManager.Domain.dll
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Domain\obj\Debug\net9.0\HolidayManager.Domain.pdb
+C:\Users\Oumaima\Desktop\Dossier Bureau\Oumaima\Etude\Learning\DemoProject\HolidayManager.Domain\obj\Debug\net9.0\ref\HolidayManager.Domain.dll
